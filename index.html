@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrio Restaurant</title>   
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav>
+  <div class="logo-container">
+  <span class="logo-text">Catering </span>
+</div>
+
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Menu -->
+  <div class="nav-menu" id="nav-menu">
+    <div class="nav-links">
+      <a href="about.html">About Us</a>
+      <a href="menu.html">Menus</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="social-icons">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-instagram"></i>
+    </div>
+  </div>
+</nav>
+ 
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("nav-menu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+  });
+</script>
+
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <span class="hero-top-text">WELCOME TO</span>
+    <h1>CATERING</h1>
+    <p class="hero-subtitle">
+      Fresh, healthy and delicious food prepared by our master chefs.
+    </p>
+  </div>
+
+  <!-- Working Hours -->
+  <div class="working-hours">
+    <div class="day">
+      <span>Saturday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+    <div class="day">
+      <span>Sunday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+    <div class="day">
+      <span>Monday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+    <div class="day">
+      <span>Tuesday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+    <div class="day">
+      <span>Wednesday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+    <div class="day">
+      <span>Thursday</span>
+      <small>10:00 - 22:00</small>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section class="menu-section">
+  <div class="menu-content">
+    <span class="menu-top-text">Taste the mood</span>
+    <h2>Our Menu</h2>
+    <p>
+      Book now Nutrio Restaurant, Nutrio Restaurant known for sharing plates, craft cocktails, thoughtfully curated wine list and impeccable service!
+    </p>
+    <div class="menu-buttons">
+      
+      <a href="menu.html" class="btn-secondary">View Menu</a>
+    </div>
+  </div>
+
+  <div class="menu-image">
+    <div class="image-circle">
+      <img src="images/steakcho.jpg" alt="Delicious Dish">
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="cta-overlay">
+    <div class="cta-content">
+      <h2>We look forward to have you dine with us</h2>
+      
+      <div class="cta-info">
+        <div class="cta-item">
+          <i class="fa fa-map-marker-alt"></i>
+          <span>Algeria-SBA , Macta2</span>
+        </div>
+        <div class="cta-item">
+          <i class="fa fa-phone"></i>
+          <span>+213-675-461-780</span>
+        </div>
+      </div>
+
+      <a href="Reserve.html" class="cta-button">Book now</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+ 
+<!-- Chefs Section -->
+<section class="chefs fade-in">
+  <h2>Our Chefs</h2>
+  <p>Meet the finest chefs, masters of their craft.</p>
+  <div class="chef-cards">
+    <div class="chef-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/chefamine.jpg" alt="Chef Amine">
+          <div class="card-content">
+            <h3>Chef Amine</h3>
+            <p>Master of Grill</p>
+          </div>
+        </div>
+        <div class="card-back">
+          <img src="images/steak.jpg" alt="Grilled Dish">
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/chefelina.jpg" alt="Chef Lina">
+          <div class="card-content">
+            <h3>Chef Lina</h3>
+            <p>Vegan Specialist</p>
+          </div>
+        </div>
+        <div class="card-back">
+          <img src="images/salade.jpg" alt="Vegan Dish">
+       
+        </div>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/chefkarime.jpg" alt="Chef 3">
+         <div class="card-content">
+            <h3>Chef Karim</h3>
+            <p>Pasta Specialist</p>
+          </div>
+        </div>
+        <div class="card-back">
+           <img src="images/PastaSpecial.jpg" alt="Vegan Dish">
+         
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-top">
+    <!-- Left: Social + Contact -->
+    <div class="footer-left">
+      <div class="footer-social">
+        <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+      <div class="footer-contact">
+        <div class="email"><a href="mailto:info@nutrio.com">@Catering.com</a></div>
+        <div class="phone">+213 675-461-780</div>
+      </div>
+    </div>
+
+    <!-- Center: Restaurant Name -->
+    <div class="footer-center">
+      Catering
+    </div>
+
+    <!-- Right: Stars -->
+    <div class="footer-right">
+      <div class="star-rating">
+        <span class="star full"></span>
+        <span class="star full"></span>
+        <span class="star full"></span>
+        <span class="star full"></span>
+        <span class="star half"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    &copy; 2026 Catering. All Rights Reserved. 
+  </div>
+</footer>
+
+
+<script>
+  const elements = document.querySelectorAll('.fade-in');
+
+  function showOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+    elements.forEach(el => {
+      const boxTop = el.getBoundingClientRect().top;
+      if (boxTop < triggerBottom) {
+        el.classList.add('show');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', showOnScroll);
+  showOnScroll();
+</script>
+
+</body>
+</html>

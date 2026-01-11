@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutrio Menu</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background-color: #111;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    background-color: #000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+
+  .back-arrow {
+    font-size: 1.6rem;
+    color: #f4c842;
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+  }
+
+  .back-arrow:hover {
+    color: #fff;
+    transform: translateX(-5px);
+  }
+
+  .logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f4c842;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+  /* Page Title */
+  .page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 30px 0 20px;
+    color: #f4c842;
+    letter-spacing: 1px;
+  }
+
+  /* Menu Sections */
+  .menu-container {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+  }
+
+  .menu-section {
+    margin-bottom: 50px;
+  }
+
+  .menu-section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #f0efec;
+    border-bottom: 2px solid #f4c742b7;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* كل سطر يحتوي على بطاقتين */
+    gap: 20px; /* المسافة بين البطاقات */
+}
+
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #1a1a1a;
+    padding: 12px 15px;
+    border-radius: 12px;
+  }
+
+  
+
+  .item-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    background-color: #333;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .item-info {
+    flex: 1;
+  }
+
+  .item-info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #eeeea4;
+  }
+
+  .item-info p {
+    margin: 2px 0 0 0;
+    font-size: 0.9rem;
+    color: #ccc;
+  }
+
+  .price {
+    font-weight: bold;
+    color: #f4c742c0;
+    white-space: nowrap;
+    margin-left: 10px;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    color: #ccc;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 600px) {
+    .menu-item {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .price {
+      margin-left: 0;
+      margin-top: 8px;
+    }
+    .item-image {
+      width: 100%;
+      height: 150px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+   <div class="logo-container">
+  <img src="images/logo.png" alt="Nutrio Logo" class="logo-img">
+  <span class="logo-text">Catering</span>
+</div>
+
+</nav>
+
+<h1 class="page-title">Our Menu</h1>
+
+<div class="menu-container">
+
+  <!-- Main Dishes -->
+<div class="menu-section">
+  <h2>Main Dishes</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+      <img src="images/Grilledhicken.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Grilled Chicken</h3>
+        <p>Marinated chicken breast with vegetables and rice</p>
+      </div>
+      <div class="price">$12.00</div>
+    </div>
+
+    <div class="menu-item">
+      <img src="images/BeefSteak.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Beef Steak</h3>
+        <p>Ribeye steak with mashed potatoes and gravy</p>
+      </div>
+      <div class="price">$18.00</div>
+    </div>
+
+    <div class="menu-item">
+      <img src="images/SeafoodPasta.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Seafood Pasta</h3>
+        <p>Spaghetti with shrimp, clams, and garlic sauce</p>
+      </div>
+      <div class="price">$16.50</div>
+    </div>
+
+    <div class="menu-item">
+      <img src="images/LambChops.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Lamb Chops</h3>
+        <p>Grilled lamb chops with rosemary and roasted vegetables</p>
+      </div>
+      <div class="price">$20.00</div>
+    </div>
+
+    <div class="menu-item">
+      <img src="images/SalmonFillet.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Salmon Fillet</h3>
+        <p>Pan-seared salmon with lemon butter sauce and asparagus</p>
+      </div>
+      <div class="price">$17.50</div>
+    </div>
+
+    <div class="menu-item">
+      <img src="images/PorkRibs.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Pork Ribs</h3>
+        <p>BBQ glazed ribs served with coleslaw and fries</p>
+      </div>
+      <div class="price">$19.00</div>
+    </div>
+  </div>
+</div>
+
+<!-- Salads -->
+<div class="menu-section">
+  <h2>Salads</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+<img src="images/GreekSalad.jpg" class="item-image">
+<div class="item-info">
+        <h3>Greek Salad</h3>
+        <p>Tomatoes, cucumbers, olives, bell peppers, feta cheese</p>
+      </div>
+      <div class="price">$6.00</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/CaesarSalad.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Caesar Salad</h3>
+        <p>Romaine lettuce, croutons, parmesan, Caesar dressing</p>
+      </div>
+      <div class="price">$6.50</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/CapreseSalad.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Caprese Salad</h3>
+        <p>Tomatoes, mozzarella, basil, balsamic glaze</p>
+      </div>
+      <div class="price">$6.80</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/QuinoaSalad.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Quinoa Salad</h3>
+        <p>Quinoa, cherry tomatoes, cucumber, feta, olive oil</p>
+      </div>
+      <div class="price">$7.00</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/SpinachSalad.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Spinach Salad</h3>
+        <p>Fresh spinach, walnuts, cranberries, goat cheese</p>
+      </div>
+      <div class="price">$6.90</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/AsianSlaw.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Asian Slaw</h3>
+        <p>Cabbage, carrots, sesame dressing, crispy noodles</p>
+      </div>
+      <div class="price">$6.50</div>
+    </div>
+  </div>
+</div>
+
+<!-- Drinks -->
+<div class="menu-section">
+  <h2>Drinks</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+<img src="images/FruitSmoothie.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Fruit Smoothie</h3>
+        <p>Fresh blended seasonal fruits</p>
+      </div>
+      <div class="price">$5.00</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/FreshJuice.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Fresh Juice</h3>
+        <p>Orange, apple, or mixed fruit juices</p>
+      </div>
+      <div class="price">$4.50</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/Coffee.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Coffee</h3>
+        <p>Arabica beans, freshly brewed</p>
+      </div>
+      <div class="price">$3.00</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/HerbalTea.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Herbal Tea</h3>
+        <p>Chamomile, mint, or green tea</p>
+      </div>
+      <div class="price">$3.50</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/IcedLatte.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Iced Latte</h3>
+        <p>Espresso with cold milk and ice</p>
+      </div>
+      <div class="price">$4.50</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/SparklingWater.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Sparkling Water</h3>
+        <p>Refreshing carbonated water with lemon</p>
+      </div>
+      <div class="price">$2.50</div>
+    </div>
+  </div>
+</div>
+
+<!-- Desserts -->
+<div class="menu-section">
+  <h2>Desserts</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+<img src="images/ChocolateCake.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Chocolate Cake</h3>
+        <p>Rich chocolate cake with ganache frosting</p>
+      </div>
+      <div class="price">$5.50</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/Cheesecake.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Cheesecake</h3>
+        <p>Creamy New York style cheesecake with berry sauce</p>
+      </div>
+      <div class="price">$6.00</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/Tiramisu.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Tiramisu</h3>
+        <p>Classic Italian dessert with coffee-soaked ladyfingers</p>
+      </div>
+      <div class="price">$6.20</div>
+    </div>
+
+    <div class="menu-item">
+<img src="images/FruitTart.jpg" class="item-image">
+      <div class="item-info">
+        <h3>Fruit Tart</h3>
+        <p>Pastry filled with custard and topped with fresh fruits</p>
+      </div>
+      <div class="price">$5.80</div>
+    </div>
+  </div>
+</div>
+
+
+</div>
+
+<footer class="footer">
+  &copy; 2026 Catering. All Rights Reserved.
+</footer>
+
+</body>
+</html>
